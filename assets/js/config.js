@@ -3,7 +3,7 @@ export const SITE = {
   name: "Chanca's Recipes",
   tagline: "Cocina casera contemporánea",
   logoText: "Chanca's Recipes",
-  baseUrl: "https://n0shell.github.io/recetario-cliente",   // dirección pública final, sin barra final
+  baseUrl: "https://n0shell-studio.github.io/chancas-recipes",   // dirección pública final, sin barra final
   language: "es"
 };
 // Las páginas estáticas de receta (recetas/<slug>/) indican cuántos niveles hay hasta la raíz del sitio.
