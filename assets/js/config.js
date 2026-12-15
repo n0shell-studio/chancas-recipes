@@ -1,8 +1,8 @@
 // Configuración central. NO poner secretos aquí (es público).
 export const SITE = {
-  name: "Recetario de n0shell",
+  name: "Chanca's Recipes",
   tagline: "Cocina casera contemporánea",
-  logoText: "Recetario de n0shell",
+  logoText: "Chanca's Recipes",
   baseUrl: "https://n0shell.github.io/recetario-cliente",   // dirección pública final, sin barra final
   language: "es"
 };
